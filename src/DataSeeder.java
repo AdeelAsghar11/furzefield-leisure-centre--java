@@ -1,3 +1,5 @@
+// Seeds 10 members and 25 attended bookings with reviews
+
 import java.util.ArrayList;
 import java.util.List;
 
