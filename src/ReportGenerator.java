@@ -1,3 +1,5 @@
+// Generates monthly lesson attendance and champion income reports
+
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
