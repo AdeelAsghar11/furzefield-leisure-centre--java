@@ -1,3 +1,5 @@
+// Domain model: Member
+
 public class Member {
     private final int memberId;
     private final String name;
