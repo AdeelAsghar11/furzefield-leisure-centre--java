@@ -1,3 +1,5 @@
+// JUnit 5 test suite: 5 test cases covering core system functionality
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import java.lang.reflect.Field;
